@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c8ttle07n87m"]
+
+[ext_resource type="Script" uid="uid://dosrt0gqrswie" path="res://global_structure/scripts/managers/character_manager.gd" id="1_4esw3"]
+[ext_resource type="Script" uid="uid://dw08x8q22vvie" path="res://global_structure/scripts/managers/signal_receiver.gd" id="1_gtsdt"]
+[ext_resource type="Script" uid="uid://dj6tbjm1uiixk" path="res://global_structure/scripts/managers/main_manager.gd" id="1_il8bp"]
+[ext_resource type="Script" uid="uid://byi4fjo7d8gel" path="res://global_structure/scripts/managers/view_manager.gd" id="1_vyi3k"]
+[ext_resource type="Script" uid="uid://c7jlbo006ispl" path="res://global_structure/scripts/managers/save_manager.gd" id="3_vnrmb"]
+[ext_resource type="Script" uid="uid://dc54pupmmw2i2" path="res://global_structure/scripts/managers/settings_manager.gd" id="3_wfpal"]
+[ext_resource type="Script" uid="uid://dv5g534ke8bpj" path="res://global_structure/scripts/managers/audio_manager.gd" id="6_sq5p8"]
+[ext_resource type="AudioStream" uid="uid://c7enyp6yrvitl" path="res://prototyping/audio/Music #24 -  Wainting for the battle.mp3" id="7_rlfu5"]
+[ext_resource type="Script" uid="uid://cucn443u1w4cc" path="res://global_structure/scripts/managers/level_manager.gd" id="7_w4pao"]
+
+[node name="main_manager" type="Node" unique_id=345693371 node_paths=PackedStringArray("_signal", "_character", "_view", "_save", "_audio", "_level")]
+process_mode = 3
+script = ExtResource("1_il8bp")
+_signal = NodePath("signal_manager")
+_character = NodePath("character_manager")
+_view = NodePath("view_manager")
+_save = NodePath("save_manager")
+_audio = NodePath("audio_manager")
+_level = NodePath("level_manager")
+
+[node name="signal_manager" type="Node" parent="." unique_id=613296240]
+script = ExtResource("1_gtsdt")
+
+[node name="character_manager" type="Node" parent="." unique_id=790578529]
+script = ExtResource("1_4esw3")
+
+[node name="view_manager" type="Node" parent="." unique_id=1266794577]
+script = ExtResource("1_vyi3k")
+
+[node name="level_manager" type="Node" parent="." unique_id=400489561]
+script = ExtResource("7_w4pao")
+
+[node name="audio_manager" type="Node" parent="." unique_id=889120839]
+script = ExtResource("6_sq5p8")
+
+[node name="default_music_player" type="AudioStreamPlayer" parent="audio_manager" unique_id=1062851788]
+process_mode = 1
+stream = ExtResource("7_rlfu5")
+volume_db = -13.665
+autoplay = true
+
+[node name="settings_manager" type="Node" parent="." unique_id=1508342904]
+script = ExtResource("3_wfpal")
+
+[node name="save_manager" type="Node" parent="." unique_id=590963812]
+script = ExtResource("3_vnrmb")

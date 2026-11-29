@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c7enyp6yrvitl"
+path="res://.godot/imported/Music #24 -  Wainting for the battle.mp3-252ebe5c52bfcb2d6cd8d5d67bd77d18.mp3str"
+
+[deps]
+
+source_file="res://prototyping/audio/Music #24 -  Wainting for the battle.mp3"
+dest_files=["res://.godot/imported/Music #24 -  Wainting for the battle.mp3-252ebe5c52bfcb2d6cd8d5d67bd77d18.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
